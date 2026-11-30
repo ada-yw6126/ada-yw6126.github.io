@@ -3,6 +3,7 @@ tag:
  - PyTorch
 
 sticky: 1
+top: 1
 ---
 
 # PyTorch for DeepLearning
