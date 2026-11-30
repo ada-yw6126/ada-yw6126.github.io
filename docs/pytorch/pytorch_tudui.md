@@ -553,8 +553,8 @@ print('训练长度:{}'.format(train_data_size))
 print('测试长度:{}'.format(test_data_size))
 
 #利用Dataloader加载数据集
-train_dataloader=DataLoader(train_data,batch_size=64)
-test_dataloader=DataLoader(test_data,batch_size=64)
+train_dataloader=DataLoader(train_data,batch_size=64,shuffle=True,num_workers=2)   
+test_dataloader=DataLoader(test_data,batch_size=64,num_workers=2)
 
 #搭建神经网络
 tudui=Tudui()
