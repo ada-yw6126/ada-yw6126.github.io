@@ -22,7 +22,7 @@ export default defineConfig({
     math: true
   },
   // base,
-  lang: 'zh-cn',
+  lang: 'en-US',
   title: 'Leo\'s notebook',
   description: 'Reinforcement study',
   // lastUpdated: true,
@@ -39,10 +39,15 @@ export default defineConfig({
       label: 'Content'
     },
     // 默认文案修改
-    returnToTopLabel: '回到顶部',
-    sidebarMenuLabel: '相关文章',
+    returnToTopLabel: 'Return To Top',
+    sidebarMenuLabel: 'Related Article',
     lastUpdated: {
-      text: '上次更新于',
+      text: 'Last updated',
+      formatOptions: {
+        dateStyle: 'medium',
+        timeStyle: 'short',
+        forceLocale: true
+      }
     },
 
     // 设置logo
