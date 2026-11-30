@@ -1,0 +1,61 @@
+/* 所有页面都显示滚动条：页面长短不同时，整体不再左右晃动 */
+html {
+    overflow-y: scroll;
+}
+
+/* ========== 顶部导航栏 ========== */
+/* 标题不再按侧边栏宽度占位，所有页面菜单位置一致 */
+@media (min-width: 60rem) {
+    .VPNavBar .title {
+        min-width: 0 !important;
+        max-width: none !important;
+    }
+}
+/* 导航菜单排到最前（紧挨网站标题），菜单里的链接靠左 */
+.VPNavBar .content-body > .menu {
+    order: -2;
+    justify-content: flex-start;
+    padding-left: 2rem;
+}
+.VPNavBar .content-body > .menu .list {
+    justify-content: flex-start;
+}
+/* 搜索框排在菜单后面，只占自身宽度 → 被挤到右边 */
+.VPNavBar .content-body > .search {
+    order: -1;
+    flex: none;
+}
+
+/* 导航栏背景统一成一整条，不再给左侧边栏单独留一块深色 */
+@media (min-width: 60rem) {
+    .VPNavBar.has-sidebar {
+        --vp-nav-col-offset: 0px !important;
+    }
+    .VPNavBar.has-sidebar .divider::before {
+        display: none;
+    }
+}
+
+/* ========== 首页背景图 ========== */
+.VPHome::before {
+    background-image: var(--home-bg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+/* 半透明遮罩：让照片上的文字和卡片更清楚 */
+.VPHome {
+    background: rgba(255, 255, 255, 0.25);
+}
+.dark .VPHome {
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* 浅色模式：卡片改成接近不透明的白色，并模糊背后的照片 */
+:root:not(.dark) {
+    --bg-gradient: 255, 255, 255, 0.9;
+}
+.VPHome .blog-item,
+.VPHome .card {
+    backdrop-filter: blur(8px);
+}

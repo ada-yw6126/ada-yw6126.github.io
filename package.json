@@ -1,0 +1,33 @@
+{
+  "name": "vitepress-blog",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "author": "粥里有勺糖",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "serve": "vitepress serve docs"
+  },
+  "dependencies": {
+    "@sugarat/theme": "^0.5.33"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "devDependencies": {
+    "markdown-it-mathjax3": "^4.3.2",
+    "pagefind": "^1.5.2",
+    "typescript": "^5.9.3",
+    "vitepress": "2.0.0-alpha.20"
+  },
+  "pnpm": {
+    "peerDependencyRules": {
+      "ignoreMissing": [
+        "@algolia/client-search",
+        "search-insights"
+      ]
+    }
+  }
+}
