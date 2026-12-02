@@ -28,9 +28,13 @@ export default defineConfig({
   // lastUpdated: true,
   // 详见：https://vitepress.dev/zh/reference/site-config#head
   head: [
-    // 配置网站的图标（显示在浏览器的 tab 上）
-    // ['link', { rel: 'icon', href: `${base}favicon.ico` }], // 修改了 base 这里也需要同步修改
-    ['link', { rel: 'icon', href: '/favicon.ico' }]
+    ['link', { rel: 'icon', href: '/favicon.ico' }],
+    ['script', {
+      defer: '',
+      src: 'https://cloud.umami.is/script.js',
+      'data-website-id': '3889363e-56bb-4b6a-8fd9-55449a2f55aa',
+      'data-domains': 'ada-yw6126.github.io'
+    }]
   ],
   themeConfig: {
     // 展示 2,3 级标题在目录中

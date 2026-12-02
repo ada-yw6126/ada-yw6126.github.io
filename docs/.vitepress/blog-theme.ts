@@ -57,6 +57,20 @@ const blogTheme = getThemeConfig({
       }
     }
   },
+  //评论
+  comment: {
+    type: 'giscus',
+    options: {
+      repo: 'ada-yw6126/ada-yw6126.github.io',
+      repoId: 'R_kgDOWB0Dlw',
+      category: 'Announcements',
+      categoryId: 'DIC_kwDOWB0Dl84DMhXo',
+      mapping: 'pathname',
+      inputPosition: 'top',
+      lang: 'en'
+    },
+    mobileMinify: true
+  },
 
 // 精选文章卡片
   hotArticle: {
