@@ -1,2 +1,4 @@
 allowBuilds:
   sharp: false
+patchedDependencies:
+  vitepress-plugin-giscus: patches/vitepress-plugin-giscus.patch

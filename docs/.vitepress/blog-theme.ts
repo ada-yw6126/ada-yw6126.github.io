@@ -16,6 +16,7 @@ import { getThemeConfig } from '@sugarat/theme/node'
 // }
 
 // 所有配置项，详见文档: https://theme.sugarat.top/
+// @ts-ignore
 const blogTheme = getThemeConfig({
   // 开启RSS支持
   // RSS,
@@ -67,8 +68,11 @@ const blogTheme = getThemeConfig({
       categoryId: 'DIC_kwDOWB0Dl84DMhXo',
       mapping: 'pathname',
       inputPosition: 'top',
-      lang: 'en'
+      lang: 'en',
+      // @ts-ignore 补丁加的字段，类型里没有
+      theme: 'transparent_dark'   // ← 新加：换成你第 1 步选的名字
     },
+    label: 'Comment',             // ← 新加：右下角浮动按钮的"评论"改成英文
     mobileMinify: true
   },
 

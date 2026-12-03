@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  vitepress-plugin-giscus: 2472f1c9aa7de6c0f065d2cdd20233d6576daa85ee194e5e3ec0eca6aed4df38
+
 importers:
 
   .:
@@ -2011,7 +2014,7 @@ snapshots:
       vitepress-plugin-announcement: 0.1.11(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
       vitepress-plugin-artalk: 0.1.7(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
       vitepress-plugin-back2top: 0.1.6(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
-      vitepress-plugin-giscus: 0.1.6(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
+      vitepress-plugin-giscus: 0.1.6(patch_hash=2472f1c9aa7de6c0f065d2cdd20233d6576daa85ee194e5e3ec0eca6aed4df38)(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
       vitepress-plugin-group-icons: 1.6.5(vite@8.4.0)
       vitepress-plugin-image-preview: 0.1.8(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3))
       vitepress-plugin-mermaid: 2.0.13(mermaid@10.9.8)(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))
@@ -3268,7 +3271,7 @@ snapshots:
       vitepress: 2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3)
       vue: 3.5.46(typescript@5.9.3)
 
-  vitepress-plugin-giscus@0.1.6(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3)):
+  vitepress-plugin-giscus@0.1.6(patch_hash=2472f1c9aa7de6c0f065d2cdd20233d6576daa85ee194e5e3ec0eca6aed4df38)(vitepress@2.0.0-alpha.20(async-validator@4.2.5)(markdown-it-mathjax3@4.3.2)(postcss@8.5.34)(typescript@5.9.3))(vue@3.5.46(typescript@5.9.3)):
     dependencies:
       '@giscus/vue': 3.1.1(vue@3.5.46(typescript@5.9.3))
       '@sugarat/theme-shared': 0.1.0

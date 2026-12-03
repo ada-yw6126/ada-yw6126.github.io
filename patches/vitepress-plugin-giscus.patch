@@ -1,0 +1,13 @@
+diff --git a/dist/components/GiscusComment.vue b/dist/components/GiscusComment.vue
+index 367c39b51cf4e76eb969d0a1d9dc7dce7daa0f52..daceca50a21f06ef3206fe790eb61d0d2b2f3e50 100644
+--- a/dist/components/GiscusComment.vue
++++ b/dist/components/GiscusComment.vue
+@@ -76,7 +76,7 @@ const iconSize = computed(() => commentConfig.value?.iconSize ?? defaultIconSize
+       reactions-enabled="1"
+       emit-metadata="0"
+       :input-position="commentConfig.inputPosition || 'top'"
+-      :theme="isDark ? 'dark' : 'light'"
++      :theme="commentConfig.theme || (isDark ? 'dark' : 'light')"
+       :lang="commentConfig.lang || 'zh-CN'"
+       :loading="commentConfig.loading || 'eager'"
+     />
